@@ -10,7 +10,7 @@
     "llm",
     "pricing"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "files": [
     "server.ts",
     "tui.tsx",

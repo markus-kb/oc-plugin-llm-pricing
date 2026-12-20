@@ -1,5 +1,7 @@
 # OpenCode LLM Pricing Plugin
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **See pricing, context windows, and features for your active LLMs — in chat and in the sidebar.**
 
 A lightweight, no-config plugin that fetches fresh data from OpenRouter on startup. It gives you input/output costs (USD per million tokens), context length, and key capabilities while you work — both as chat tools and as a live sidebar panel.
@@ -218,4 +220,4 @@ The TUI sidebar architecture (slot registration pattern, factory closure for sha
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE) for details.
